@@ -3057,5 +3057,26 @@
     "build_hash": "6246d66d558c3905a21676fa8927171fe792da82",
     "build_date": "2026-11-30T06:54:27+00:00",
     "first_seen": "2026-11-30T07:13:06.335544+00:00"
+  },
+  {
+    "channel": "stable",
+    "build_number": 681930,
+    "build_hash": "d7c890a16c898dce9b6783c30bf1fc1fcad52242",
+    "build_date": "2026-11-30T08:22:54+00:00",
+    "first_seen": "2026-11-30T20:58:25.238644+00:00"
+  },
+  {
+    "channel": "ptb",
+    "build_number": 681930,
+    "build_hash": "d7c890a16c898dce9b6783c30bf1fc1fcad52242",
+    "build_date": "2026-11-30T08:22:54+00:00",
+    "first_seen": "2026-11-30T20:58:25.238644+00:00"
+  },
+  {
+    "channel": "canary",
+    "build_number": 682346,
+    "build_hash": "9317f06c421741c8f8bf152f2baf9c032fd93cb6",
+    "build_date": "2026-11-30T20:53:24+00:00",
+    "first_seen": "2026-11-30T20:58:25.238644+00:00"
   }
 ]
