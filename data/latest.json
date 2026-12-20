@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-20T04:19:13.534383+00:00",
+  "updated_at": "2026-12-20T10:39:18.372945+00:00",
   "channels": {
     "stable": {
       "build_number": 698700,
       "build_hash": "9e6c9ddb6c77fee094f9c05eacd8ee93b2e03a8c",
       "build_date": "2026-12-18T08:23:25+00:00",
-      "scraped_at": "2026-12-20T04:19:13.534383+00:00"
+      "scraped_at": "2026-12-20T10:39:18.372945+00:00"
     },
     "ptb": {
       "build_number": 698700,
       "build_hash": "9e6c9ddb6c77fee094f9c05eacd8ee93b2e03a8c",
       "build_date": "2026-12-18T08:23:25+00:00",
-      "scraped_at": "2026-12-20T04:19:13.534383+00:00"
+      "scraped_at": "2026-12-20T10:39:18.372945+00:00"
     },
     "canary": {
-      "build_number": 699567,
-      "build_hash": "6fe7d8d4f844722e4d316a114d497c56fe4a4e2a",
-      "build_date": "2026-12-20T00:57:35+00:00",
-      "scraped_at": "2026-12-20T04:19:13.534383+00:00"
+      "build_number": 699591,
+      "build_hash": "02eeafbe1b850328219e2d7db24d2e79e07697fd",
+      "build_date": "2026-12-20T10:08:46+00:00",
+      "scraped_at": "2026-12-20T10:39:18.372945+00:00"
     }
   }
 }
