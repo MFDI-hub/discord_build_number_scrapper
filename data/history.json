@@ -3855,5 +3855,12 @@
     "build_hash": "c3f9b4776014c62240dface3efc99de96c93d44c",
     "build_date": "2026-12-28T22:57:13+00:00",
     "first_seen": "2026-12-29T00:34:11.565197+00:00"
+  },
+  {
+    "channel": "canary",
+    "build_number": 701671,
+    "build_hash": "2e58b29f3f3cc778668b76bb397c76ddefa14f76",
+    "build_date": "2026-12-29T07:35:23+00:00",
+    "first_seen": "2026-12-29T07:57:33.158257+00:00"
   }
 ]
